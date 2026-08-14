@@ -19,4 +19,4 @@ This project demonstrates how regular expressions can be used in lexical analysi
 
 ## Authors
 
-CSC339 Project
+Team CSC339 project
